@@ -1,0 +1,187 @@
+{
+  "platform": "zhihu",
+  "platform_name": "知乎热榜",
+  "time": "2026-12-04 17:57:44",
+  "items": [
+    {
+      "title": "金正恩逛天津拎走特产麻花、参观乳品公司现场喝牛奶，他首次对华国事访问为何去了天津？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111901218402591505",
+      "rank": 1
+    },
+    {
+      "title": "如何看待美国众议院下周预计将就永久禁止中国汽车进入美国进行投票？这对中国汽车行业会有什么影响？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111844258558890741",
+      "rank": 2
+    },
+    {
+      "title": "如何评价minimax M4登顶国模sota，前端能力比肩opus5.5，算是有力反驳了蒸馏论吗？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2112081389369806955",
+      "rank": 3
+    },
+    {
+      "title": "人形机器兵首次亮相中国航展，这是什么？与机器狼协同执行任务，展现了哪些作战能力？背后涉及哪些突破？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111748960641738369",
+      "rank": 4
+    },
+    {
+      "title": "博主称遭谢娜盗图融AI发营业图，谢娜摄影师承认并道歉，你怎么看明星用AI发营业照的行为？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111546754600657359",
+      "rank": 5
+    },
+    {
+      "title": "曾经被称为「纸黄金」的邮票如今转手流通困难，年轻人没兴趣是它失宠的原因吗？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111845443449643577",
+      "rank": 6
+    },
+    {
+      "title": "早教账号让婴儿在零下 5 度雪天做冷空气浴，视频中新生儿衣着单薄，嘴唇冻得发紫，婴儿真能扛住这样冻吗？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111523632942007889",
+      "rank": 7
+    },
+    {
+      "title": "颜宁否认 Nature 论文造假，称是「电生理记录饱和阶段数据处理的常规操作」，如何看待这一回应？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2112131736037618636",
+      "rank": 8
+    },
+    {
+      "title": "婆婆在明知泡面过期的情况下给了我一箱泡面，我表面开心收下但是心里不太舒服，可以被理解吗？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2109658588734026595",
+      "rank": 9
+    },
+    {
+      "title": "为什么倚天中，张三丰一生心血创出的武功太极拳剑不如九阴中最下乘的武学？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2000248993305892299",
+      "rank": 10
+    },
+    {
+      "title": "尼泊尔宣布泥石流灾害中失踪的 3915 人全部遇难，哪些信息值得关注？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111769933046608316",
+      "rank": 11
+    },
+    {
+      "title": "怎么看 Qwen4-35B-A3B 正式开源，有什么优势？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2112150301759256565",
+      "rank": 12
+    },
+    {
+      "title": "那威因心血管疾病去世，天冷的时候更容易心梗是真的吗？日常哪些不起眼的信号其实需要重视？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111932605226678001",
+      "rank": 13
+    },
+    {
+      "title": "怎么看待媒体曝沙特一海军营地发生意外事故，包括海军总司令在内的多名叙利亚高级军官身亡？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111932896898455440",
+      "rank": 14
+    },
+    {
+      "title": "为什么老外的house是独栋，中国的别墅也建成小区的形式?",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/1040826990",
+      "rank": 15
+    },
+    {
+      "title": "如何评价万项在采访中说“我可能要一生都在治愈童年，希望未来更坚强不再害怕”？他从前经历了什么？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2112093683172501386",
+      "rank": 16
+    },
+    {
+      "title": "除了常见粮食作物外，还有哪些植物淀粉含量比较高？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/66975852",
+      "rank": 17
+    },
+    {
+      "title": "《欢迎来龙餐馆》中最打动你的是什么？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2072806787129008819",
+      "rank": 18
+    },
+    {
+      "title": "科技部发布智能机器人研发伦理指引，要求机器人标明身份、不得伪装成人，人类可随时关停，如何看待这一规定？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111066044882278138",
+      "rank": 19
+    },
+    {
+      "title": "如何评价《星布谷地》公测？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2112098795446081520",
+      "rank": 20
+    },
+    {
+      "title": "比特币一度跌破 5.1 万美元，美国国家安全局预警 AI 或威胁加密技术，AI 真的能够攻破比特币吗？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111883422478099140",
+      "rank": 21
+    },
+    {
+      "title": "耿同学回应颜宁论文数据问题，称「身份越特殊，越要说清楚」，事件后续会如何发展？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111948118111544973",
+      "rank": 22
+    },
+    {
+      "title": "如何才能做出超好吃的水煮牛肉？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/34875276",
+      "rank": 23
+    },
+    {
+      "title": "家庭富裕情况下还需要让孩子勤俭吗？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2108802201825170339",
+      "rank": 24
+    },
+    {
+      "title": "当孩子想成为电竞选手时，家长应该如何支持和引导？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2041121264903968203",
+      "rank": 25
+    },
+    {
+      "title": "多个沉寂长达 17 年的比特币地址被激活，这意味着什么？会对加密货币市场产生什么影响？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111895248091869328",
+      "rank": 26
+    },
+    {
+      "title": "你的家乡有哪些具有地方特色的美食 ？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2106056538238601033",
+      "rank": 27
+    },
+    {
+      "title": "《功夫女足》在周星驰的作品中可以排到什么梯队？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2059228082540697355",
+      "rank": 28
+    },
+    {
+      "title": "有哪些简单的家常小菜分享呢？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/1941985445903827750",
+      "rank": 29
+    },
+    {
+      "title": "智能汽车的发展，应优先满足个体体验，还是优先考虑公共利益？",
+      "hot_value": 0,
+      "link": "https://www.zhihu.com/question/2111545552311805584",
+      "rank": 30
+    }
+  ]
+}
