@@ -1,0 +1,307 @@
+{
+  "platform": "weibo",
+  "platform_name": "微博热搜",
+  "time": "2026-12-10 09:22:24",
+  "items": [
+    {
+      "title": "英雄联盟",
+      "hot_value": 1179342,
+      "link": "https://s.weibo.com/weibo?q=%E8%8B%B1%E9%9B%84%E8%81%94%E7%9B%9F",
+      "rank": 1
+    },
+    {
+      "title": "闻到这8种气味请立刻离开",
+      "hot_value": 1103167,
+      "link": "https://s.weibo.com/weibo?q=%E9%97%BB%E5%88%B0%E8%BF%998%E7%A7%8D%E6%B0%94%E5%91%B3%E8%AF%B7%E7%AB%8B%E5%88%BB%E7%A6%BB%E5%BC%80",
+      "rank": 2
+    },
+    {
+      "title": "解码中国能源安全底气",
+      "hot_value": 846442,
+      "link": "https://s.weibo.com/weibo?q=%E8%A7%A3%E7%A0%81%E4%B8%AD%E5%9B%BD%E8%83%BD%E6%BA%90%E5%AE%89%E5%85%A8%E5%BA%95%E6%B0%94",
+      "rank": 3
+    },
+    {
+      "title": "美联储加息落地金价跳水",
+      "hot_value": 738971,
+      "link": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF%E8%90%BD%E5%9C%B0%E9%87%91%E4%BB%B7%E8%B7%B3%E6%B0%B4",
+      "rank": 4
+    },
+    {
+      "title": "后会友期一副好牌打得稀烂",
+      "hot_value": 555173,
+      "link": "https://s.weibo.com/weibo?q=%E5%90%8E%E4%BC%9A%E5%8F%8B%E6%9C%9F%E4%B8%80%E5%89%AF%E5%A5%BD%E7%89%8C%E6%89%93%E5%BE%97%E7%A8%80%E7%83%82",
+      "rank": 5
+    },
+    {
+      "title": "WorkBuddy删完一天工作",
+      "hot_value": 352985,
+      "link": "https://s.weibo.com/weibo?q=WorkBuddy%E5%88%A0%E5%AE%8C%E4%B8%80%E5%A4%A9%E5%B7%A5%E4%BD%9C",
+      "rank": 6
+    },
+    {
+      "title": "黄金",
+      "hot_value": 352905,
+      "link": "https://s.weibo.com/weibo?q=%E9%BB%84%E9%87%91",
+      "rank": 7
+    },
+    {
+      "title": "云初令首日热度超逐玉",
+      "hot_value": 351989,
+      "link": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4%E9%A6%96%E6%97%A5%E7%83%AD%E5%BA%A6%E8%B6%85%E9%80%90%E7%8E%89",
+      "rank": 8
+    },
+    {
+      "title": "郭晓婷王天辰微醺吻",
+      "hot_value": 351657,
+      "link": "https://s.weibo.com/weibo?q=%E9%83%AD%E6%99%93%E5%A9%B7%E7%8E%8B%E5%A4%A9%E8%BE%B0%E5%BE%AE%E9%86%BA%E5%90%BB",
+      "rank": 9
+    },
+    {
+      "title": "美联储 黄金",
+      "hot_value": 351030,
+      "link": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%20%E9%BB%84%E9%87%91",
+      "rank": 10
+    },
+    {
+      "title": "39岁华人女性按摩店被捅77刀",
+      "hot_value": 350350,
+      "link": "https://s.weibo.com/weibo?q=39%E5%B2%81%E5%8D%8E%E4%BA%BA%E5%A5%B3%E6%80%A7%E6%8C%89%E6%91%A9%E5%BA%97%E8%A2%AB%E6%8D%8577%E5%88%80",
+      "rank": 11
+    },
+    {
+      "title": "韩国网友解释韩裔为何帮华裔",
+      "hot_value": 349535,
+      "link": "https://s.weibo.com/weibo?q=%E9%9F%A9%E5%9B%BD%E7%BD%91%E5%8F%8B%E8%A7%A3%E9%87%8A%E9%9F%A9%E8%A3%94%E4%B8%BA%E4%BD%95%E5%B8%AE%E5%8D%8E%E8%A3%94",
+      "rank": 12
+    },
+    {
+      "title": "黑人博主称美国黑人因嫉妒讨厌亚裔",
+      "hot_value": 349209,
+      "link": "https://s.weibo.com/weibo?q=%E9%BB%91%E4%BA%BA%E5%8D%9A%E4%B8%BB%E7%A7%B0%E7%BE%8E%E5%9B%BD%E9%BB%91%E4%BA%BA%E5%9B%A0%E5%AB%89%E5%A6%92%E8%AE%A8%E5%8E%8C%E4%BA%9A%E8%A3%94",
+      "rank": 13
+    },
+    {
+      "title": "梁杰财大部分家人都在海外",
+      "hot_value": 348618,
+      "link": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2%E5%A4%A7%E9%83%A8%E5%88%86%E5%AE%B6%E4%BA%BA%E9%83%BD%E5%9C%A8%E6%B5%B7%E5%A4%96",
+      "rank": 14
+    },
+    {
+      "title": "梁杰财的妻子没在广东",
+      "hot_value": 348227,
+      "link": "https://s.weibo.com/weibo?q=%E6%A2%81%E6%9D%B0%E8%B4%A2%E7%9A%84%E5%A6%BB%E5%AD%90%E6%B2%A1%E5%9C%A8%E5%B9%BF%E4%B8%9C",
+      "rank": 15
+    },
+    {
+      "title": "好莱坞对梁杰财遇害集体冷漠",
+      "hot_value": 347524,
+      "link": "https://s.weibo.com/weibo?q=%E5%A5%BD%E8%8E%B1%E5%9D%9E%E5%AF%B9%E6%A2%81%E6%9D%B0%E8%B4%A2%E9%81%87%E5%AE%B3%E9%9B%86%E4%BD%93%E5%86%B7%E6%BC%A0",
+      "rank": 16
+    },
+    {
+      "title": "A股稳市政策",
+      "hot_value": 346984,
+      "link": "https://s.weibo.com/weibo?q=A%E8%82%A1%E7%A8%B3%E5%B8%82%E6%94%BF%E7%AD%96",
+      "rank": 17
+    },
+    {
+      "title": "阿森纳2比4皇马",
+      "hot_value": 346075,
+      "link": "https://s.weibo.com/weibo?q=%E9%98%BF%E6%A3%AE%E7%BA%B32%E6%AF%944%E7%9A%87%E9%A9%AC",
+      "rank": 18
+    },
+    {
+      "title": "肺癌晚期妈妈下厨男子以为在做梦",
+      "hot_value": 345885,
+      "link": "https://s.weibo.com/weibo?q=%E8%82%BA%E7%99%8C%E6%99%9A%E6%9C%9F%E5%A6%88%E5%A6%88%E4%B8%8B%E5%8E%A8%E7%94%B7%E5%AD%90%E4%BB%A5%E4%B8%BA%E5%9C%A8%E5%81%9A%E6%A2%A6",
+      "rank": 19
+    },
+    {
+      "title": "落枕毒株",
+      "hot_value": 345166,
+      "link": "https://s.weibo.com/weibo?q=%E8%90%BD%E6%9E%95%E6%AF%92%E6%A0%AA",
+      "rank": 20
+    },
+    {
+      "title": "小罗伯特唐尼发了和刘思慕互动",
+      "hot_value": 344446,
+      "link": "https://s.weibo.com/weibo?q=%E5%B0%8F%E7%BD%97%E4%BC%AF%E7%89%B9%E5%94%90%E5%B0%BC%E5%8F%91%E4%BA%86%E5%92%8C%E5%88%98%E6%80%9D%E6%85%95%E4%BA%92%E5%8A%A8",
+      "rank": 21
+    },
+    {
+      "title": "后援会回应杨紫浪琴活动取消",
+      "hot_value": 343772,
+      "link": "https://s.weibo.com/weibo?q=%E5%90%8E%E6%8F%B4%E4%BC%9A%E5%9B%9E%E5%BA%94%E6%9D%A8%E7%B4%AB%E6%B5%AA%E7%90%B4%E6%B4%BB%E5%8A%A8%E5%8F%96%E6%B6%88",
+      "rank": 22
+    },
+    {
+      "title": "钟鸿森 Faker",
+      "hot_value": 343522,
+      "link": "https://s.weibo.com/weibo?q=%E9%92%9F%E9%B8%BF%E6%A3%AE%20Faker",
+      "rank": 23
+    },
+    {
+      "title": "伞素",
+      "hot_value": 293000,
+      "link": "https://s.weibo.com/weibo?q=%E4%BC%9E%E7%B4%A0",
+      "rank": 24
+    },
+    {
+      "title": "孙千素颜美成这样还会有什么烦恼",
+      "hot_value": 268001,
+      "link": "https://s.weibo.com/weibo?q=%E5%AD%99%E5%8D%83%E7%B4%A0%E9%A2%9C%E7%BE%8E%E6%88%90%E8%BF%99%E6%A0%B7%E8%BF%98%E4%BC%9A%E6%9C%89%E4%BB%80%E4%B9%88%E7%83%A6%E6%81%BC",
+      "rank": 25
+    },
+    {
+      "title": "入冬第一天27岁小伙一觉起来脑梗死",
+      "hot_value": 267066,
+      "link": "https://s.weibo.com/weibo?q=%E5%85%A5%E5%86%AC%E7%AC%AC%E4%B8%80%E5%A4%A927%E5%B2%81%E5%B0%8F%E4%BC%99%E4%B8%80%E8%A7%89%E8%B5%B7%E6%9D%A5%E8%84%91%E6%A2%97%E6%AD%BB",
+      "rank": 26
+    },
+    {
+      "title": "英伟达回应黄仁勋年薪降至1美元",
+      "hot_value": 264223,
+      "link": "https://s.weibo.com/weibo?q=%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%9B%9E%E5%BA%94%E9%BB%84%E4%BB%81%E5%8B%8B%E5%B9%B4%E8%96%AA%E9%99%8D%E8%87%B31%E7%BE%8E%E5%85%83",
+      "rank": 27
+    },
+    {
+      "title": "刘亦菲三次发声全是逆风局",
+      "hot_value": 263228,
+      "link": "https://s.weibo.com/weibo?q=%E5%88%98%E4%BA%A6%E8%8F%B2%E4%B8%89%E6%AC%A1%E5%8F%91%E5%A3%B0%E5%85%A8%E6%98%AF%E9%80%86%E9%A3%8E%E5%B1%80",
+      "rank": 28
+    },
+    {
+      "title": "爱奇艺首日热度破8000的剧",
+      "hot_value": 259479,
+      "link": "https://s.weibo.com/weibo?q=%E7%88%B1%E5%A5%87%E8%89%BA%E9%A6%96%E6%97%A5%E7%83%AD%E5%BA%A6%E7%A0%B48000%E7%9A%84%E5%89%A7",
+      "rank": 29
+    },
+    {
+      "title": "美联储今年第二次加息",
+      "hot_value": 257337,
+      "link": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%E4%BB%8A%E5%B9%B4%E7%AC%AC%E4%BA%8C%E6%AC%A1%E5%8A%A0%E6%81%AF",
+      "rank": 30
+    },
+    {
+      "title": "Alan长文致谢",
+      "hot_value": 256593,
+      "link": "https://s.weibo.com/weibo?q=Alan%E9%95%BF%E6%96%87%E8%87%B4%E8%B0%A2",
+      "rank": 31
+    },
+    {
+      "title": "台媒称成毅两京十五日年末最夯陆剧",
+      "hot_value": 254158,
+      "link": "https://s.weibo.com/weibo?q=%E5%8F%B0%E5%AA%92%E7%A7%B0%E6%88%90%E6%AF%85%E4%B8%A4%E4%BA%AC%E5%8D%81%E4%BA%94%E6%97%A5%E5%B9%B4%E6%9C%AB%E6%9C%80%E5%A4%AF%E9%99%86%E5%89%A7",
+      "rank": 32
+    },
+    {
+      "title": "终于懂为啥有人那么爱妈妈了",
+      "hot_value": 253761,
+      "link": "https://s.weibo.com/weibo?q=%E7%BB%88%E4%BA%8E%E6%87%82%E4%B8%BA%E5%95%A5%E6%9C%89%E4%BA%BA%E9%82%A3%E4%B9%88%E7%88%B1%E5%A6%88%E5%A6%88%E4%BA%86",
+      "rank": 33
+    },
+    {
+      "title": "云初令首日热度的含金量",
+      "hot_value": 249267,
+      "link": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4%E9%A6%96%E6%97%A5%E7%83%AD%E5%BA%A6%E7%9A%84%E5%90%AB%E9%87%91%E9%87%8F",
+      "rank": 34
+    },
+    {
+      "title": "叶舒华多国语言悼念梁杰财",
+      "hot_value": 246230,
+      "link": "https://s.weibo.com/weibo?q=%E5%8F%B6%E8%88%92%E5%8D%8E%E5%A4%9A%E5%9B%BD%E8%AF%AD%E8%A8%80%E6%82%BC%E5%BF%B5%E6%A2%81%E6%9D%B0%E8%B4%A2",
+      "rank": 35
+    },
+    {
+      "title": "印度人凌晨排队办中国签证",
+      "hot_value": 201995,
+      "link": "https://s.weibo.com/weibo?q=%E5%8D%B0%E5%BA%A6%E4%BA%BA%E5%87%8C%E6%99%A8%E6%8E%92%E9%98%9F%E5%8A%9E%E4%B8%AD%E5%9B%BD%E7%AD%BE%E8%AF%81",
+      "rank": 36
+    },
+    {
+      "title": "亿万富翁继承人嫌保姆点龙虾沙拉",
+      "hot_value": 185249,
+      "link": "https://s.weibo.com/weibo?q=%E4%BA%BF%E4%B8%87%E5%AF%8C%E7%BF%81%E7%BB%A7%E6%89%BF%E4%BA%BA%E5%AB%8C%E4%BF%9D%E5%A7%86%E7%82%B9%E9%BE%99%E8%99%BE%E6%B2%99%E6%8B%89",
+      "rank": 37
+    },
+    {
+      "title": "高校教师课堂与学生冲突后被辞退",
+      "hot_value": 183568,
+      "link": "https://s.weibo.com/weibo?q=%E9%AB%98%E6%A0%A1%E6%95%99%E5%B8%88%E8%AF%BE%E5%A0%82%E4%B8%8E%E5%AD%A6%E7%94%9F%E5%86%B2%E7%AA%81%E5%90%8E%E8%A2%AB%E8%BE%9E%E9%80%80",
+      "rank": 38
+    },
+    {
+      "title": "2026KPL冬季转会期",
+      "hot_value": 171576,
+      "link": "https://s.weibo.com/weibo?q=2026KPL%E5%86%AC%E5%AD%A3%E8%BD%AC%E4%BC%9A%E6%9C%9F",
+      "rank": 39
+    },
+    {
+      "title": "美联储加息美股剧震",
+      "hot_value": 159882,
+      "link": "https://s.weibo.com/weibo?q=%E7%BE%8E%E8%81%94%E5%82%A8%E5%8A%A0%E6%81%AF%E7%BE%8E%E8%82%A1%E5%89%A7%E9%9C%87",
+      "rank": 40
+    },
+    {
+      "title": "布兰妮声援梁杰财",
+      "hot_value": 157153,
+      "link": "https://s.weibo.com/weibo?q=%E5%B8%83%E5%85%B0%E5%A6%AE%E5%A3%B0%E6%8F%B4%E6%A2%81%E6%9D%B0%E8%B4%A2",
+      "rank": 41
+    },
+    {
+      "title": "被捅77刀女工儿子不相信妈妈去世",
+      "hot_value": 155241,
+      "link": "https://s.weibo.com/weibo?q=%E8%A2%AB%E6%8D%8577%E5%88%80%E5%A5%B3%E5%B7%A5%E5%84%BF%E5%AD%90%E4%B8%8D%E7%9B%B8%E4%BF%A1%E5%A6%88%E5%A6%88%E5%8E%BB%E4%B8%96",
+      "rank": 42
+    },
+    {
+      "title": "美主持人怒怼议员别管凶手想啥",
+      "hot_value": 147888,
+      "link": "https://s.weibo.com/weibo?q=%E7%BE%8E%E4%B8%BB%E6%8C%81%E4%BA%BA%E6%80%92%E6%80%BC%E8%AE%AE%E5%91%98%E5%88%AB%E7%AE%A1%E5%87%B6%E6%89%8B%E6%83%B3%E5%95%A5",
+      "rank": 43
+    },
+    {
+      "title": "离职沟通会上手机突然恢复出厂设置",
+      "hot_value": 137505,
+      "link": "https://s.weibo.com/weibo?q=%E7%A6%BB%E8%81%8C%E6%B2%9F%E9%80%9A%E4%BC%9A%E4%B8%8A%E6%89%8B%E6%9C%BA%E7%AA%81%E7%84%B6%E6%81%A2%E5%A4%8D%E5%87%BA%E5%8E%82%E8%AE%BE%E7%BD%AE",
+      "rank": 44
+    },
+    {
+      "title": "自助烤肉蘸料糊成高脂水泥",
+      "hot_value": 137501,
+      "link": "https://s.weibo.com/weibo?q=%E8%87%AA%E5%8A%A9%E7%83%A4%E8%82%89%E8%98%B8%E6%96%99%E7%B3%8A%E6%88%90%E9%AB%98%E8%84%82%E6%B0%B4%E6%B3%A5",
+      "rank": 45
+    },
+    {
+      "title": "森林北辅导作业被气到狂撸铁",
+      "hot_value": 133098,
+      "link": "https://s.weibo.com/weibo?q=%E6%A3%AE%E6%9E%97%E5%8C%97%E8%BE%85%E5%AF%BC%E4%BD%9C%E4%B8%9A%E8%A2%AB%E6%B0%94%E5%88%B0%E7%8B%82%E6%92%B8%E9%93%81",
+      "rank": 46
+    },
+    {
+      "title": "没有审美开店像进谁家卧室",
+      "hot_value": 129825,
+      "link": "https://s.weibo.com/weibo?q=%E6%B2%A1%E6%9C%89%E5%AE%A1%E7%BE%8E%E5%BC%80%E5%BA%97%E5%83%8F%E8%BF%9B%E8%B0%81%E5%AE%B6%E5%8D%A7%E5%AE%A4",
+      "rank": 47
+    },
+    {
+      "title": "Suk伞兵互动",
+      "hot_value": 128493,
+      "link": "https://s.weibo.com/weibo?q=Suk%E4%BC%9E%E5%85%B5%E4%BA%92%E5%8A%A8",
+      "rank": 48
+    },
+    {
+      "title": "云初令拍出了虞书欣的人生镜头",
+      "hot_value": 128397,
+      "link": "https://s.weibo.com/weibo?q=%E4%BA%91%E5%88%9D%E4%BB%A4%E6%8B%8D%E5%87%BA%E4%BA%86%E8%99%9E%E4%B9%A6%E6%AC%A3%E7%9A%84%E4%BA%BA%E7%94%9F%E9%95%9C%E5%A4%B4",
+      "rank": 49
+    },
+    {
+      "title": "敖瑞鹏王玉雯刚开机就亲上了",
+      "hot_value": 127949,
+      "link": "https://s.weibo.com/weibo?q=%E6%95%96%E7%91%9E%E9%B9%8F%E7%8E%8B%E7%8E%89%E9%9B%AF%E5%88%9A%E5%BC%80%E6%9C%BA%E5%B0%B1%E4%BA%B2%E4%B8%8A%E4%BA%86",
+      "rank": 50
+    }
+  ]
+}
